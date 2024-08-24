@@ -1,3 +1,5 @@
+# Installation
+
 Here are the instruction on how to install and setup the Laravel Keap package:
 
 ## Prerequisites
