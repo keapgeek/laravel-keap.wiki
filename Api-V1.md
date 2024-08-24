@@ -30,3 +30,15 @@ Here are all the entrypoints of the API v1
 * [Oauth](https://github.com/keapgeek/laravel-keap/wiki/Oauth)
 
 * [Opportunity](https://github.com/keapgeek/laravel-keap/wiki/Opportunity)
+
+* [Order](https://github.com/keapgeek/laravel-keap/wiki/Order)
+
+* [Product](https://github.com/keapgeek/laravel-keap/wiki/Product)
+
+* [Settings](https://github.com/keapgeek/laravel-keap/wiki/Settings)
+
+* [Tag](https://github.com/keapgeek/laravel-keap/wiki/Tag)
+
+* [Task](https://github.com/keapgeek/laravel-keap/wiki/Task)
+
+* [User](https://github.com/keapgeek/laravel-keap/wiki/User)
