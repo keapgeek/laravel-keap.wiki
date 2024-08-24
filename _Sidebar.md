@@ -3,6 +3,6 @@ Laravel Keap
 
 * [Installation Guide](https://github.com/keapgeek/laravel-keap/wiki/Installation-Guide)
 
-* [API V1](https://github.com/keapgeek/laravel-keap/wiki/Facade)
+* [Basics](https://github.com/keapgeek/laravel-keap/wiki/Facade)
 
 * [API V1](https://github.com/keapgeek/laravel-keap/wiki/Api-v1)
