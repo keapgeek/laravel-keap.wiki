@@ -6,7 +6,7 @@ There are some packages out there that bridge Keap and Laravel, but they are all
 
 ---
 
-### ⚠️ Let's be honest, the PHP-SDK is shit.
+# ⚠️ Let's be honest, the PHP-SDK is shit.
 
 ---
 
@@ -146,6 +146,6 @@ How to call the APIs, how to configure the package, which kind of requests you c
 
 It is all in here!
 
-[Get Started Now!](https://github.com/get-started)
+[Get Started Now!](https://github.com/keapgeek/laravel-keap/wiki/Installation-Guide)
 
 And in case of any problem, we are here to help you!
