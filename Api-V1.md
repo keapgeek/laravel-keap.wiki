@@ -16,3 +16,17 @@ Here are all the entrypoints of the API v1
 * [Email Address](https://github.com/keapgeek/laravel-keap/wiki/Email-Address)
 
 * [Email](https://github.com/keapgeek/laravel-keap/wiki/Email)
+
+* [Files](https://github.com/keapgeek/laravel-keap/wiki/File)
+
+* [Hooks](https://github.com/keapgeek/laravel-keap/wiki/Hooks)
+
+* [Locale](https://github.com/keapgeek/laravel-keap/wiki/Locale)
+
+* [Merchant](https://github.com/keapgeek/laravel-keap/wiki/Merchant)
+
+* [Note](https://github.com/keapgeek/laravel-keap/wiki/Note)
+
+* [Oauth](https://github.com/keapgeek/laravel-keap/wiki/Oauth)
+
+* [Opportunity](https://github.com/keapgeek/laravel-keap/wiki/Opportunity)
