@@ -1,7 +1,7 @@
 # The API Entrypoints of V1 
 Here are all the entrypoints of the API v1
 
-* [Account Info](https://github.com/keapgeek/laravel-keap/wiki/Account Info)
+* [Account Info](https://github.com/keapgeek/laravel-keap/wiki/Account-Info)
 
 * [Affiliate](https://github.com/keapgeek/laravel-keap/wiki/Affiliate)
 
