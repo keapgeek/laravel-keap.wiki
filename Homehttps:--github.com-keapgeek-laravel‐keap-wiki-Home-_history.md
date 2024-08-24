@@ -4,9 +4,11 @@ If you are on this website, you were probably looking for a way to connect your 
 
 There are some packages out there that bridge Keap and Laravel, but they are all based on the PHP-SDK offered by Infusionsoft.
 
----
+--- 
 
-## ⚠️ Let's be honest, the PHP-SDK is shit.
+### ⚠️ Let's be honest, the PHP-SDK is shit.
+
+--- 
 
 What is the problem with the SDK? Well...
 
