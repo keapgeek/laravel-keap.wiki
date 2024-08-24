@@ -14,3 +14,5 @@ Here are all the entrypoints of the API v1
 * [Contact](https://github.com/keapgeek/laravel-keap/wiki/Contact)
 
 * [Email Address](https://github.com/keapgeek/laravel-keap/wiki/Email-Address)
+
+* [Email](https://github.com/keapgeek/laravel-keap/wiki/Email)
