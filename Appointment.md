@@ -1,5 +1,3 @@
-# Appointment
-
 The appointment entrypoints allow users to create and update appointments.
 
 The appointment model has the following attributes:
@@ -20,7 +18,7 @@ The appointment model has the following attributes:
 
 The `remind_time` are values in minutes before `start_date` to show a pop-up reminder. The only acceptable values are _5, 10, 15, 30, 60, 120, 240, 480, 1440, 2880_.
 
-## List
+# List
 
 The method `list` retrieves a list of all the tasks for the authenticated user. This is currently valid only for Keap Max Classic users.
 
@@ -48,8 +46,7 @@ It returns an array with all the appointments that fullfill the criteria.
 
 You can input any Carbon parsable string in the date fields, since they will automatically be converted into timestamps using Carbon::parse.
 
-## Count
-
+# Count
 The method `count` returns the count of items in the query.
 
 ```php
@@ -68,7 +65,7 @@ Same as for the list, this method accepts optional parameters, to query on.
 
 It returns an integer.
 
-## Create
+# Create
 
 The method `create` creates a Appointment for a given contact. It must contain at least one item in `title` or `due_date` all the other attributes are optional.
 
@@ -97,7 +94,7 @@ If a user is specified via user_id, he will be notified.
 
 This method will return the appointment model, with a appointment id, and created and updated timestamps.
 
-## Find
+# Find
 
 This method retrieves a specific appointment with respect to user permissions. The authenticated user will need the "can view all records" permission for the appointment.
 
@@ -109,7 +106,7 @@ Keap::appointment()->find($appointment_id);
 
 This method returns the appointment model or null if not found.
 
-## Replace
+# Replace
 
 The method `replace` replaces completely the existing appointment. It will updated all the submitted fields and replace the other with the default values.
 
@@ -134,7 +131,7 @@ This method returns the updated apointment model.
 
 You can input any Carbon parsable string in the date fields, since they will automatically be converted into timestamps using Carbon::parse.
 
-## Update
+# Update
 
 The method `update` updates the appointment, where the input data is given as in the format for the create method.
 
@@ -159,7 +156,7 @@ This method returns the updated apointment model.
 
 You can input any Carbon parsable string in the date fields, since they will automatically be converted into timestamps using Carbon::parse.
 
-## Delete
+# Delete
 
 The `delete` method allows to delete an appointment given its id.
 
@@ -171,7 +168,7 @@ Keap::appointment()->delete($appointment_id);
 
 This method returns true, if the appointment has been deleted, or null if not found.
 
-## Model
+# Model
 
 The method `model` retrieves information about the custom fields and properties on the Keap appointment model.
 
