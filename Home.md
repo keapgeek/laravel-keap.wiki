@@ -1,4 +1,4 @@
-**Dear Developer, welcome to the Laravel Keap wikia! **
+# Dear Developer, welcome to the Laravel Keap wikia!
 
 If you are on this website, you were probably looking for a way to connect your Laravel App to the Keap (or Infusionsoft) API.
 
