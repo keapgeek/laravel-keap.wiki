@@ -8,8 +8,6 @@ There are some packages out there that bridge Keap and Laravel, but they are all
 
 ## ⚠️ Let's be honest, the PHP-SDK is shit.
 
----
-
 What is the problem with the SDK? Well...
 
 ### Problem 1
